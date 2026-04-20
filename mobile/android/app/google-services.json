@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "279312307814",
+    "project_id": "movil1f",
+    "storage_bucket": "movil1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279312307814:android:e6c77cb4b9801f35ccbfa7",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC1JA6WUkrirCnH5Ss1QC0FyOPNhNX010"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

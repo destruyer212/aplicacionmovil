@@ -1,0 +1,21 @@
+{
+  "name": "aplicacionmovil-backend",
+  "version": "1.0.0",
+  "description": "API backend para app movil Flutter",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed:users": "node scripts/create-users.js"
+  },
+  "keywords": [],
+  "author": "Carlos",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}

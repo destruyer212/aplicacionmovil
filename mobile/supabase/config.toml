@@ -1,0 +1,13 @@
+# Configuracion de Supabase CLI.
+# https://supabase.com/docs/guides/functions/function-configuration
+#
+# Los JWT de sesion recientes usan algoritmo ES256. El gateway de Edge Functions
+# puede responder 401 UNAUTHORIZED_UNSUPPORTED_TOKEN_ALGORITHM si verify_jwt = true.
+# Desactivamos la verificacion en el gateway; cada funcion valida la sesion con
+# createClient(..., { global: { headers: { Authorization } } }).auth.getUser().
+
+[functions.notify-admin-disconnect]
+verify_jwt = false
+
+[functions.admin-manage-workers]
+verify_jwt = false
